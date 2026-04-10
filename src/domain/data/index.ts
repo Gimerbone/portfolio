@@ -1,0 +1,121 @@
+export const personal = {
+  name: "Muhammad Hafizh",
+  title: "Informatics Student & AI Researcher",
+  subtitle: "Building at the intersection of machine learning, software engineering, and real-world impact.",
+  location: "Bandung, West Java, Indonesia",
+  email: "gimerbone@gmail.com",
+  linkedin: "https://linkedin.com/in/gimerbone",
+  github: "https://github.com/gimerbone",
+  gpa: "3.87",
+  university: "Telkom University",
+};
+
+export const experiences = [
+  {
+    id: 1,
+    role: "Research Assistant",
+    company: "Telkom University",
+    type: "Internship · On-site",
+    period: "Apr 2026 – Present",
+    desc: "Studying and implementing Physics-Informed Neural Networks (PINNs) for data-driven modeling and analysis. Supporting ML model development, evaluation, and contributing to research publications.",
+    tags: ["PINNs", "Machine Learning", "Academic Research"],
+  },
+  {
+    id: 2,
+    role: "Teaching Assistant",
+    company: "Telkom University",
+    type: "Contract · Hybrid",
+    period: "Jan 2026 – Present",
+    desc: "Designing problem sets, quizzes, and practicum exercises for algorithm and programming courses. Collaborating with lecturers to align assessments with learning objectives.",
+    tags: ["Curriculum Design", "Algorithms", "Assessment"],
+  },
+  {
+    id: 3,
+    role: "Web Developer",
+    company: "Alam Hijau Babel",
+    type: "Freelance · Remote",
+    period: "Feb 2026 – Present",
+    desc: "Developing a responsive landing page for the company using React.js, enabling a clean digital presence for their business.",
+    tags: ["React.js", "Web Development", "Freelance"],
+  },
+  {
+    id: 4,
+    role: "IT Consultant",
+    company: "Alam Hijau Babel",
+    type: "Freelance · Hybrid",
+    period: "Feb 2026 – Present",
+    desc: "Helping the company migrate to web and social media, managing and improving Google Business performance.",
+    tags: ["IT Consulting", "Digital Strategy", "Google Business"],
+  },
+  {
+    id: 5,
+    role: "SEAL Division Staff Muda",
+    company: "Himpunan Mahasiswa Informatika Telkom University",
+    type: "Internship · Hybrid",
+    period: "Sep 2025 – Feb 2026",
+    desc: "Planned and executed offline and online events supporting academic and research activities. Organized industry visits and managed participant coordination.",
+    tags: ["Event Planning", "Leadership", "Coordination"],
+  },
+  {
+    id: 6,
+    role: "Web Development Intern",
+    company: "GDGoC Telkom University Bandung",
+    type: "Internship · Remote",
+    period: "Dec 2024 – May 2025",
+    desc: "Designed and developed a responsive landing page and product management dashboard for a travel agency using React.js and Firebase with real-time data synchronization.",
+    tags: ["React.js", "Firebase", "UI/UX"],
+  },
+];
+
+export const projects = [
+  {
+    id: 1,
+    title: "Deep Learning Research — ICoICT",
+    desc: "Co-authoring a deep learning paper submitted to the ICoICT Challenge, focusing on neural network applications for data-driven analysis.",
+    tags: ["Deep Learning", "Research", "Neural Networks"],
+    status: "In Progress",
+  },
+  {
+    id: 2,
+    title: "Trading App",
+    desc: "Leading a team of 5 as Project Manager & System Analyst to build a trading application, overseeing architecture, requirements, and delivery.",
+    tags: ["Project Management", "System Analysis", "Team Lead"],
+    status: "In Progress",
+  },
+  {
+    id: 3,
+    title: "Math Course App",
+    desc: "Building a Java-based math learning application as System Analyst and Backend Developer in a team of 5, focusing on clean architecture and backend logic.",
+    tags: ["Java", "Backend", "System Design"],
+    status: "In Progress",
+  },
+  {
+    id: 4,
+    title: "Alam Hijau Babel Landing Page",
+    desc: "Developed a company landing page using React.js for a business in Bangka-Belitung, focusing on clean design and mobile responsiveness.",
+    tags: ["React.js", "Web Dev", "Freelance"],
+    status: "Live",
+  },
+  {
+    id: 5,
+    title: "Travel Agency Dashboard",
+    desc: "Built a responsive product management dashboard with real-time data sync using React.js and Firebase during GDGoC internship.",
+    tags: ["React.js", "Firebase", "Dashboard"],
+    status: "Completed",
+  },
+  {
+    id: 6,
+    title: "UI Research Project",
+    desc: "Conducting UI/UX research as a class project, exploring user interface design principles and their impact on user experience.",
+    tags: ["UI Research", "UX", "Academic"],
+    status: "In Progress",
+  },
+];
+
+export const skills = [
+  { category: "AI / ML", items: ["Machine Learning", "Deep Learning", "Neural Networks", "PINNs", "Data Mining"] },
+  { category: "Web", items: ["React.js", "TypeScript", "JavaScript", "Firebase", "HTML/CSS"] },
+  { category: "Engineering", items: ["Java", "Backend Dev", "System Analysis", "OOP", "Git"] },
+  { category: "Research", items: ["Academic Research", "Scientific Writing", "Data Analysis", "Literature Review"] },
+  { category: "Leadership", items: ["Project Management", "Team Collaboration", "Event Planning", "IT Consulting"] },
+];
